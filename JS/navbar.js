@@ -2,7 +2,7 @@ const nav = `
 <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top nav-fixed">
     <div class="container-fluid">
         <a class="navbar-brand justify-content-center">
-            <img src="../IMG/pata.png" width="20" height="20" class="d-inline-block align-text-top ms-5">
+            <img src="../../IMG/pata.png" width="20" height="20" class="d-inline-block align-text-top ms-5">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
             aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
@@ -11,13 +11,13 @@ const nav = `
         <div class="collapse navbar-collapse mx-auto justify-content-center" id="navbarNavDropdown">
             <ul class="navbar-nav gap-3">
                 <li class="nav-item">
-                    <a class="nav-link" aria-current="page" href="../index.html""></i> Inicio</a>
+                    <a class="nav-link" aria-current="page" href="../../HTML/home/index.html""></i> Inicio</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="../HTML/acercaNosotros.html">Sobre nosotros</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="../HTML/contactanos.html">Contactanos</a>
+                    <a class="nav-link" href="../../HTML/contactanos/index.html">Contactanos</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="../index.html">Reservas/Admin</a>
