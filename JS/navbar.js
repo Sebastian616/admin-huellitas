@@ -20,7 +20,7 @@ const nav = `
                     <a class="nav-link" href="../HTML/contactanos.html">Contactanos</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="../admin.html">Reservas/Admin</a>
+                    <a class="nav-link" href="../index.html">Reservas/Admin</a>
                 </li>
 
             </ul>
