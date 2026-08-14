@@ -17,7 +17,7 @@ const nav = `
                     <a class="nav-link" href="../HTML/acercaNosotros.html">Sobre nosotros</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="../contactanos/index.html">Contactanos</a>
+                    <a class="nav-link" href="href="/admin-huellitas/contactanos/">Contactanos</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="../../index.html">Reservas/Admin</a>
